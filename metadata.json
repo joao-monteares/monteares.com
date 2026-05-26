@@ -1,0 +1,6 @@
+{
+  "name": "Monteares Seguros - Cotação Inteligente",
+  "description": "Formulário estilo Typeform para coleta de dados de cotação de seguros (Saúde, Vida, Automóvel).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
